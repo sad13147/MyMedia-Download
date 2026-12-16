@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tag": "v2.0.0",
+  "generatedAt": "2026-12-16",
+  "notes": "## MyMusic 2.0.0：从 MyMedia 拆分出来的独立音乐软件\n\n- 只做音乐：跨源无损搜索（波点/酷我/咪咕/QQ 音乐/网易云聚合）、歌单粘贴导入与同步、无损下载、播放队列、同步歌词。\n- 播放队列按 QQ 音乐逻辑：列表循环 / 单曲循环 / 随机 / 顺序，拖拽排序、点击跳播、移除、清空。\n- 无损优先 + 自动换源：解析直链后校验真实音频流，音源失效时自动切换到同名同歌手的可用无损源，可在正在播放页手动切换音质线路。\n- QQ 音乐 / 网易云 / 汽水音乐三个账号可同时登录（Cookie 导入）、同时使用，不分主从。\n- 下载保存到 音乐\\MyMusic，支持重试 / 取消 / 打开所在文件夹；配置保存在 %APPDATA%\\MyMusic。\n- Windows x64 单文件免安装 exe。",
+  "assets": {
+    "MyMusic-2.0.0-win64.exe": {
+      "urls": [
+        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.0.0/MyMusic-2.0.0-win64.exe",
+        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.0.0/MyMusic-2.0.0-win64.exe"
+      ],
+      "sha256": "817693e3398b9dbfbddf39a408ccbe18c2059063b1f1f024a0256f23f85b833e",
+      "size": 31281152
+    }
+  }
+}
