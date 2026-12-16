@@ -1,24 +1,24 @@
 {
-  "version": "2.1.0",
-  "tag": "v2.1.0",
+  "version": "2.2.0",
+  "tag": "v2.2.0",
   "generatedAt": "2026-12-16",
-  "notes": "## MyMusic 2.1.0\n\n- 全新自绘应用图标（桌面 exe 与安卓端共用同一套设计，桌面版带 exe 图标与版本信息，安卓为自适应图标）。\n- 新增 Android 版（arm64-v8a，Android 8.0+）：下载优先的移动端 —— 底部 搜索 / 歌单 / 下载 / 账号 四个 Tab，点歌曲任意一行即可下载，行尾图标显示 下载中 / 已完成（✓），下载页可看进度、取消、重试、删除与「下载位置」。\n- 安卓端封面改为直接加载 https 原图（不预加载、不变形），歌单可整单下载；下载保存到 Android/data/dev.sad13147.mymusic/files/Music。\n- 桌面版同步升级到 2.1.0（功能与 2.0.0 一致，换新图标 + 版本号）。",
+  "notes": "## MyMusic 2.2.0\n\n- 新增完整播放页：桌面端侧边栏「正在播放」—— 大封面 + 右侧同步歌词 + 底部大控制条；安卓端全屏播放页（大封面 + 歌词 + 控制条）+ 底部迷你播放条。\n- 新增同步歌词：逐行高亮、居中平滑滚动、点击歌词行跳转，无歌词 / 纯音乐有独立提示。\n- 新增 4 种播放模式：顺序播放 / 列表循环 / 单曲循环 / 随机播放（随机不重复、上一首可回退），播放页与队列抽屉同步切换。\n- 播放稳定性优化：源失效自动跳下一首（防死循环）；Android 音频改走自定义协议 mmstream://localhost，规避 WebView 明文 http 限制；支持进度拖动、音量 / 静音与系统媒体按键。\n- 搜索结果、歌单、已下载列表均可直接点播（手机端点歌曲行播放，行尾保留下载按钮；下载页已完成曲目也可播放）。",
   "assets": {
-    "MyMusic-2.1.0-win64.exe": {
+    "MyMusic-2.2.0-win64.exe": {
       "urls": [
-        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.1.0/MyMusic-2.1.0-win64.exe",
-        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.1.0/MyMusic-2.1.0-win64.exe"
+        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.0/MyMusic-2.2.0-win64.exe",
+        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.0/MyMusic-2.2.0-win64.exe"
       ],
-      "sha256": "949ef19ee7dde795e9156372aa1e1a38d3985833901b23360b516a55f154965f",
-      "size": 22003200
+      "sha256": "8e9ae4ea1e1889b13dd2a263e74a08a7c41c6a531b06a22a74d6b1fe7996eb1a",
+      "size": 22032384
     },
-    "MyMusic-2.1.0-arm64.apk": {
+    "MyMusic-2.2.0-arm64.apk": {
       "urls": [
-        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.1.0/MyMusic-2.1.0-arm64.apk",
-        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.1.0/MyMusic-2.1.0-arm64.apk"
+        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.0/MyMusic-2.2.0-arm64.apk",
+        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.0/MyMusic-2.2.0-arm64.apk"
       ],
-      "sha256": "dc669e9a2823e3a72c5f730685ba68b7ed2995c22d1714777ef0f3f8e81269da",
-      "size": 26015630
+      "sha256": "a1eb910a3da70785055a8f7e392808d50196528c86973d62d75c1bd1f810e676",
+      "size": 26044943
     }
   }
 }
