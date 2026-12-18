@@ -1,24 +1,24 @@
 {
-  "version": "2.2.1",
-  "tag": "v2.2.1",
-  "generatedAt": "2026-12-16",
-  "notes": "## MyMusic 2.2.1\n\n- 修复安卓端点播报错「播放失败: Failed to load because no supported source was found.」：安卓音频流改走 WebView 可加载的 https://mmstream.localhost（应用内协议拦截，支持 Range/206），不再使用自定义 scheme 作为媒体源。\n- 登录改为应用内登录窗口：点击「登录账号」后直接在应用内（桌面独立窗口 / 安卓全屏）打开对应平台登录页，登录成功自动读取并保存 Cookie，不再依赖系统浏览器，也不用手动复制 Cookie。\n- 登录窗口简化操作：登录成功自动关闭并刷新账号状态；提供悬浮「取消登录」按钮；支持关闭窗口取消、取消状态同步、超时提示；手动导入 Cookie 收进备用折叠项。\n- 安卓端补充 WebView Cookie 读取/清除能力（CookieManager，支持 HttpOnly）与第三方 Cookie，登录态更可靠；退出登录或切换账号会清理旧 WebView Cookie。\n- 修复登录会话取消后状态仍显示等待中的问题。",
+  "version": "2.2.2",
+  "tag": "v2.2.2",
+  "generatedAt": "2026-12-18",
+  "notes": "## MyMusic 2.2.2\n\n- 修复登录页跳到手机版网页/下载客户端引导页：安卓端应用内登录窗口强制桌面版 UA 与桌面视口，并自动定位登录入口；QQ 音乐、网易云使用桌面版登录页，汽水音乐使用抖音桌面网页登录。\n- 简化登录：点击「登录账号」直接打开应用内登录窗口，登录成功后自动识别并保存 Cookie；保留悬浮「取消登录」与手动 Cookie 备用。\n- 歌单支持真正导入并长期保存到本机：在歌单页或搜索框粘贴歌单链接即可导入，完整曲目快照保存本地，离线也能打开、播放与下载；支持刷新歌单（失败保留本地）与删除本地歌单。\n- 修复歌单页看不到已保存歌单的问题（歌单列表类型被清空）。\n- 包含 2.2.1 的安卓端音源代理修复：解决点播「Failed to load because no supported source was found」。",
   "assets": {
-    "MyMusic-2.2.1-win64.exe": {
+    "MyMusic-2.2.2-win64.exe": {
       "urls": [
-        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.1/MyMusic-2.2.1-win64.exe",
-        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.1/MyMusic-2.2.1-win64.exe"
+        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-win64.exe",
+        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-win64.exe"
       ],
-      "sha256": "2cfaab90af2b6bc1f2f70abfb2911ddf24fb91eaf08214ec3933a375194ea685",
-      "size": 22112256
+      "sha256": "acedfd6ae891a6ad385e9b7d89508d8754196b925d34c291ac691e4cbc18721f",
+      "size": 22122496
     },
-    "MyMusic-2.2.1-arm64.apk": {
+    "MyMusic-2.2.2-arm64.apk": {
       "urls": [
-        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.1/MyMusic-2.2.1-arm64.apk",
-        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.1/MyMusic-2.2.1-arm64.apk"
+        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-arm64.apk",
+        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-arm64.apk"
       ],
-      "sha256": "a4888a7011d862d89e66fd103d503014a92b70da7a6e81b26c9129afa46094fb",
-      "size": 26126758
+      "sha256": "158fa85eb6ee7777be926145f6d1c54e812c4957e6dd324850fd171aaa2bc5a1",
+      "size": 26137187
     }
   }
 }

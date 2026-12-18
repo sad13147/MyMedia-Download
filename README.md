@@ -4,7 +4,7 @@
 
 ## 下载
 
-到 [Releases](../../releases/latest) 下载最新版（v2.2.1）：
+到 [Releases](../../releases/latest) 下载最新版（v2.2.2）：
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
@@ -12,9 +12,9 @@
 | Android 8.0+ arm64 | `MyMusic-<版本>-arm64.apk` | 搜索 / 歌单 / 下载 / 账号，支持点播、全屏播放页、歌词与迷你播放条 |
 | 校验 | `SHA256SUMS-<版本>.txt` | `certutil -hashfile <文件> SHA256` 对照 |
 
-直链（v2.2.1）：
-- Windows：`https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.1/MyMusic-2.2.1-win64.exe`（镜像：`https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.1/MyMusic-2.2.1-win64.exe`）
-- Android：`https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.1/MyMusic-2.2.1-arm64.apk`（镜像：`https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.1/MyMusic-2.2.1-arm64.apk`）
+直链（v2.2.2）：
+- Windows：`https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-win64.exe`（镜像：`https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-win64.exe`）
+- Android：`https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-arm64.apk`（镜像：`https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-arm64.apk`）
 
 ## 更新清单
 
@@ -23,9 +23,10 @@
 
 清单里的 `assets` 给出文件名、下载地址（Gitee 优先、GitHub 兜底）、SHA-256 与字节数。
 
-## 2.2.1 更新
+## 2.2.2 更新
 
-- 修复安卓端点播报错 `播放失败: Failed to load because no supported source was found.`
-- 登录改为应用内登录窗口：桌面独立窗口 / 安卓全屏，登录成功自动识别并保存 Cookie，不再依赖系统浏览器
-- 登录窗口支持悬浮「取消登录」、关闭取消、超时提示；手动粘贴 Cookie 保留为备用
-- 安卓端补充 WebView Cookie（含 HttpOnly）读取 / 清理与第三方 Cookie 支持
+- 登录页不再跳手机版/下载客户端页：应用内登录窗口强制桌面版 UA 与视口；QQ 音乐、网易云用桌面版登录页，汽水音乐用抖音桌面网页登录
+- 点击「登录账号」直接打开应用内登录窗口，登录成功自动识别并保存 Cookie；保留取消按钮与手动 Cookie 备用
+- 歌单支持真正导入并保存到本机：歌单页或搜索框粘贴链接即可导入，完整曲目快照保存本地，离线可打开/播放/下载
+- 支持刷新歌单（失败保留本地）与删除本地歌单；修复歌单列表显示为空的问题
+- 包含 2.2.1 安卓音源代理修复，解决点播「Failed to load because no supported source was found」
