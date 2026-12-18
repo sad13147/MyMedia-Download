@@ -1,24 +1,24 @@
 {
-  "version": "2.2.2",
-  "tag": "v2.2.2",
+  "version": "2.2.3",
+  "tag": "v2.2.3",
   "generatedAt": "2026-12-18",
-  "notes": "## MyMusic 2.2.2\n\n- 修复登录页跳到手机版网页/下载客户端引导页：安卓端应用内登录窗口强制桌面版 UA 与桌面视口，并自动定位登录入口；QQ 音乐、网易云使用桌面版登录页，汽水音乐使用抖音桌面网页登录。\n- 简化登录：点击「登录账号」直接打开应用内登录窗口，登录成功后自动识别并保存 Cookie；保留悬浮「取消登录」与手动 Cookie 备用。\n- 歌单支持真正导入并长期保存到本机：在歌单页或搜索框粘贴歌单链接即可导入，完整曲目快照保存本地，离线也能打开、播放与下载；支持刷新歌单（失败保留本地）与删除本地歌单。\n- 修复歌单页看不到已保存歌单的问题（歌单列表类型被清空）。\n- 包含 2.2.1 的安卓端音源代理修复：解决点播「Failed to load because no supported source was found」。",
+  "notes": "## MyMusic 2.2.3\n\n- 安卓系统返回键改为应用内逐层返回：先收起弹窗/队列，再退出播放页、歌单详情回到上一页；首页再按一次才回到桌面，不再直接退出软件。\n- 安卓下载完成后自动保存到公共目录 内部存储/Music/MyMusic，文件管理里直接可见；旧版已下载文件首次打开下载页自动补存。\n- 界面全面重做：深色渐变玻璃质感，移动端悬浮底栏与迷你播放条、底部弹窗，歌曲/歌单/下载/账号改为卡片式布局，桌面端同步更新。\n- 下载列表显示实际保存位置，完成项可直接播放、查看位置或删除。",
   "assets": {
-    "MyMusic-2.2.2-win64.exe": {
+    "MyMusic-2.2.3-win64.exe": {
       "urls": [
-        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-win64.exe",
-        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-win64.exe"
+        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.3/MyMusic-2.2.3-win64.exe",
+        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.3/MyMusic-2.2.3-win64.exe"
       ],
-      "sha256": "acedfd6ae891a6ad385e9b7d89508d8754196b925d34c291ac691e4cbc18721f",
-      "size": 22122496
+      "sha256": "d89f20ce5169aec3195b8589a3ed4b29489a7680c5dba67ebb12274feeaddd2b",
+      "size": 22141952
     },
-    "MyMusic-2.2.2-arm64.apk": {
+    "MyMusic-2.2.3-arm64.apk": {
       "urls": [
-        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-arm64.apk",
-        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.2/MyMusic-2.2.2-arm64.apk"
+        "https://gitee.com/sad13147/MyMusic-Download/releases/download/v2.2.3/MyMusic-2.2.3-arm64.apk",
+        "https://github.com/sad13147/MyMusic-Download/releases/download/v2.2.3/MyMusic-2.2.3-arm64.apk"
       ],
-      "sha256": "158fa85eb6ee7777be926145f6d1c54e812c4957e6dd324850fd171aaa2bc5a1",
-      "size": 26137187
+      "sha256": "d1cc856a1207c2976a38433f4bb7cf946448971aa775a84ec7d56dd705e066b9",
+      "size": 26157119
     }
   }
 }
